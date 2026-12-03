@@ -2,14 +2,6 @@
 
 <div align="center">
 
-![khalil-xmr, building quietly since 2023. Web2, Web3, Linux, Python, Docker. Founder at humanoid·studio, websites, stores, Web3.](assets/typing.svg)
-
-</div>
-
-<div align="center">
-
-[![LinkedIn](assets/badge-linkedin.svg)](https://www.linkedin.com/in/khalilrdjh/) [![X](assets/badge-x.svg)](https://x.com/Khalil_xmr)
-&nbsp;
 ![Fedora, XFCE4](assets/badge-env.svg)
 
 </div>
@@ -18,44 +10,15 @@
 
 ## About
 
-`$ whoami`
+My dev sandbox: side projects, open source and things I build to learn.
 
-- SysAdmin by trade, back-end dev by choice: running infrastructure and shipping software since 2022
-- Founder of **humanoid·studio**, a freelance web studio. Websites and stores for small businesses, Web3 for crypto projects.
 - Daily stack: Python · Node.js · Docker · Linux · MongoDB · REST APIs
-- Based in Thailand · Freelance remote since 2023
 
 <img width="100%" height="2" src="assets/divider.svg" alt="">
 
-## What I'm Working On
+## Open source
 
-<table>
-  <tr>
-    <td align="center" width="60">🌿</td>
-    <td><strong><a href="https://ecologiclife.fr">EcologicLife</a></strong></td>
-    <td>Active client project.</td>
-  </tr>
-  <tr>
-    <td align="center" width="60">⬡</td>
-    <td><strong><a href="https://humanoidstudio.dev">humanoid·studio</a></strong></td>
-    <td>Freelance web studio for small businesses and crypto projects: WordPress, e-commerce, Web3 and infrastructure.</td>
-  </tr>
-  <tr>
-    <td align="center" width="60">◈</td>
-    <td><strong><a href="https://github.com/Marlodevfs/donotkyc">DoNotKYC</a></strong></td>
-    <td>Contributor to an open directory of no-KYC crypto platforms, built with Marlodevfs.</td>
-  </tr>
-</table>
-
-<img width="100%" height="2" src="assets/divider.svg" alt="">
-
-## Services @ humanoid·studio
-
-<div align="center">
-
-![WordPress, E-commerce, Web3 / DApps, Infrastructure](assets/badges-services.svg)
-
-</div>
+[DoNotKYC](https://github.com/Marlodevfs/donotkyc): contributor to an open directory of no-KYC crypto platforms, built with Marlodevfs.
 
 <img width="100%" height="2" src="assets/divider.svg" alt="">
 
@@ -68,10 +31,6 @@
 **Infra & Ops**
 
 ![Docker, Git, Linux, Fedora, XFCE4, Veeam](assets/badges-infra.svg)
-
-**ITSM & Security**
-
-![ServiceNow, Intune, Bitdefender](assets/badges-itsm.svg)
 
 <img width="100%" height="2" src="assets/divider.svg" alt="">
 
@@ -96,12 +55,3 @@
 [![snake](https://raw.githubusercontent.com/khalil-xmr/khalil-xmr/output/github-contribution-grid-snake-dark.svg)](https://github.com/khalil-xmr)
 
 </div>
-
----
-
-<div align="center">
-
-Made with ❤️ &nbsp;·&nbsp; Thailand 🇹🇭 & France 🇫🇷 &nbsp;·&nbsp; Open to freelance missions
-
-</div>
-
