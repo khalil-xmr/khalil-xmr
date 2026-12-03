@@ -28,9 +28,13 @@ My dev sandbox: side projects, open source and things I build to learn.
 
 ![Python, Node.js, JavaScript, REST API, MongoDB, MySQL, Web3](assets/badges-dev.svg)
 
+**Mobile & Front-end**
+
+![Kotlin, Android, Capacitor, Astro, React, Tailwind CSS](assets/badges-mobile.svg)
+
 **Infra & Ops**
 
-![Docker, Git, Linux, Fedora, GNOME, Veeam](assets/badges-infra.svg)
+![Docker, Git, Linux, Fedora, GNOME](assets/badges-infra.svg)
 
 <img width="100%" height="2" src="assets/divider.svg" alt="">
 
